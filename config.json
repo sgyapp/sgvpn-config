@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "last_updated": "2026-01-20",
+  "api": {
+    "base_url": "https://shiguangyun.pro",
+    "backup_urls": [
+      "https://api.shiguangyun.pro",
+      "https://backup.shiguangyun.pro"
+    ]
+  },
+  "app": {
+    "name": "拾光云",
+    "slogan": "连接世界，拾取光阴",
+    "support_url": "https://shiguangyun.pro/support",
+    "privacy_url": "https://shiguangyun.pro/privacy",
+    "terms_url": "https://shiguangyun.pro/terms",
+    "telegram_group": "https://t.me/shiguangyun",
+    "telegram_channel": "https://t.me/shiguangyun_news"
+  },
+  "features": {
+    "enable_register": true,
+    "enable_invite": true,
+    "enable_ticket": true,
+    "enable_announcement": true,
+    "min_app_version": "1.0.0",
+    "force_update_version": null
+  },
+  "payment": {
+    "callback_scheme": "sgvpn://payment/callback"
+  }
+}
